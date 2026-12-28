@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "commit-digest"
+version = "0.1.0"
+description = "Turn git history into a clean changelog/standup digest"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Your Name"}]
+keywords = ["git", "changelog", "standup", "cli", "developer-tools"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Utilities",
+]
+
+[project.scripts]
+commit-digest = "commit_digest.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["commit_digest*"]
